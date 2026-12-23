@@ -13,10 +13,14 @@ kotlin {
 dependencies {
     implementation(project(":shared"))
 
+    implementation(platform(libs.koin.bom))
     implementation(libs.androidx.activity.compose)
-
+    implementation(libs.koin.android)
     implementation(libs.compose.uiToolingPreview)
     debugImplementation(libs.compose.uiTooling)
+
+    testImplementation(libs.koin.test)
+    testImplementation(libs.koin.test.junit4)
 }
 
 android {
