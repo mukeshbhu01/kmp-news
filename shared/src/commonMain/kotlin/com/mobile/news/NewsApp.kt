@@ -2,12 +2,11 @@ package com.mobile.news
 
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.runtime.Composable
-import androidx.compose.ui.tooling.preview.Preview
+import com.mobile.news.navigation.NewsNavigation
 
 @Composable
-@Preview
-fun App() {
+fun NewsApp() {
     MaterialTheme {
-
+        NewsNavigation()
     }
 }

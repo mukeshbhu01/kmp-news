@@ -6,6 +6,7 @@ plugins {
     alias(libs.plugins.composeMultiplatform)
     alias(libs.plugins.composeCompiler)
     alias(libs.plugins.kotlinx.serialization)
+
 }
 
 kotlin {
@@ -43,29 +44,19 @@ kotlin {
     }
     sourceSets {
         androidMain.dependencies {
-            implementation(libs.compose.uiToolingPreview)
-            implementation(libs.compose.uiTooling)
-            implementation(libs.koin.android)
+            implementation(libs.bundles.androidx.ui)
         }
         commonMain.dependencies {
+            implementation(project(":features:feed"))
+            implementation(project(":features:summary"))
+
             implementation(project.dependencies.platform(libs.koin.bom))
 
-            implementation(libs.compose.runtime)
-            implementation(libs.compose.foundation)
-            implementation(libs.compose.material3)
-            implementation(libs.compose.ui)
-            implementation(libs.compose.components.resources)
-            implementation(libs.compose.uiToolingPreview)
-            implementation(libs.androidx.lifecycle.runtimeCompose)
-            api(libs.androidx.lifecycle.viewmodel)
+            implementation(libs.bundles.kotlinx.compose.ui)
+            implementation(libs.bundles.kotlinx.navigation)
+            implementation(libs.bundles.koin.core)
 
-            implementation(libs.nav3.ui)
-            implementation(libs.nav3.viewmodel)
             implementation(libs.kotlinx.serialization.json)
-            implementation(libs.koin.core)
-            implementation(libs.koin.compose)
-            implementation(libs.koin.annotations)
-            implementation(libs.koin.compose.viewmodel)
         }
         commonTest.dependencies {
             implementation(libs.kotlin.test)
@@ -75,8 +66,4 @@ kotlin {
             implementation(libs.androidx.testRunner)
         }
     }
-}
-
-dependencies {
-    androidRuntimeClasspath(libs.compose.uiTooling)
 }

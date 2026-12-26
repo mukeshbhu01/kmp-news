@@ -1,4 +1,4 @@
-package com.mobile.news.feed.presentation
+package presentation.feed
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
