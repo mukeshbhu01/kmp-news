@@ -9,8 +9,8 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import core.ui.DrawScaffold
-import news.features.feed.generated.resources.Res
-import news.features.feed.generated.resources.page_title_news_feed
+import news.features.feed.ui.generated.resources.Res
+import news.features.feed.ui.generated.resources.page_title_news_feed
 import org.jetbrains.compose.resources.stringResource
 
 @Composable

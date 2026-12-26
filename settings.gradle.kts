@@ -29,6 +29,8 @@ dependencyResolutionManagement {
 
 include(":androidApp")
 include(":shared")
-include(":features:feed")
-include(":features:summary")
+include(":features:feed:ui")
+include(":features:feed:domain")
+include(":features:summary:ui")
+include(":features:summary:domain")
 include(":core:common")

@@ -47,8 +47,8 @@ kotlin {
             implementation(libs.bundles.androidx.ui)
         }
         commonMain.dependencies {
-            implementation(project(":features:feed"))
-            implementation(project(":features:summary"))
+            implementation(project(":features:feed:ui"))
+            implementation(project(":features:summary:ui"))
 
             implementation(project.dependencies.platform(libs.koin.bom))
 

@@ -11,6 +11,7 @@ kotlinxVersion = "2.5.0"
 kotlinxSerialization = "1.13.0"
 kotlinxNav3Ui = "1.2.0"
 kotlinxLifecycle = "2.11.0"
+kotlinxCoroutines = "1.11.0"
 
 koin = "4.2.2"
 coreKtx = "1.20.0"
@@ -21,33 +22,34 @@ appcompat = "1.8.0"
 material = "1.14.0"
 
 [libraries]
-androidx-activity-compose               = { module = "androidx.activity:activity-compose",                          version.ref = "androidxActivity" }
-kotlinx-serialization-json              = { module = "org.jetbrains.kotlinx:kotlinx-serialization-json",            version.ref = "kotlinxSerialization" }
-kotlinx-lifecycle-runtime               = { module = "org.jetbrains.androidx.lifecycle:lifecycle-runtime-compose",  version.ref = "kotlinxLifecycle" }
-kotlinx-lifecycle-viewmodel             = { module = "org.jetbrains.androidx.lifecycle:lifecycle-viewmodel-compose", version.ref = "kotlinxLifecycle" }
-kotlinx-nav3-viewmodel                  = { module = "org.jetbrains.androidx.lifecycle:lifecycle-viewmodel-navigation3", version.ref = "kotlinxLifecycle" }
-kotlinx-nav3-ui                         = { module = "org.jetbrains.androidx.navigation3:navigation3-ui",           version.ref = "kotlinxNav3Ui" }
-kotlinx-compose-runtime                 = { module = "org.jetbrains.compose.runtime:runtime",                       version.ref = "kotlinxCMP" }
-kotlinx-compose-foundation              = { module = "org.jetbrains.compose.foundation:foundation",                 version.ref = "kotlinxCMP" }
-kotlinx-compose-material3               = { module = "org.jetbrains.compose.material3:material3",                   version.ref = "kotlinxCMP" }
-kotlinx-compose-ui                      = { module = "org.jetbrains.compose.ui:ui",                                 version.ref = "kotlinxCMP" }
-kotlinx-compose-resources               = { module = "org.jetbrains.compose.components:components-resources",       version.ref = "kotlinxCMP" }
-kotlinx-compose-ui-tooling              = { module = "org.jetbrains.compose.ui:ui-tooling",                         version.ref = "kotlinxCMP" }
-kotlinx-compose-preview                 = { module = "org.jetbrains.compose.ui:ui-tooling-preview",                 version.ref = "kotlinxCMP" }
+androidx-activity-compose = { module = "androidx.activity:activity-compose", version.ref = "androidxActivity" }
+kotlinx-serialization-json = { module = "org.jetbrains.kotlinx:kotlinx-serialization-json", version.ref = "kotlinxSerialization" }
+kotlinx-lifecycle-runtime = { module = "org.jetbrains.androidx.lifecycle:lifecycle-runtime-compose", version.ref = "kotlinxLifecycle" }
+kotlinx-lifecycle-viewmodel = { module = "org.jetbrains.androidx.lifecycle:lifecycle-viewmodel-compose", version.ref = "kotlinxLifecycle" }
+kotlinx-nav3-viewmodel = { module = "org.jetbrains.androidx.lifecycle:lifecycle-viewmodel-navigation3", version.ref = "kotlinxLifecycle" }
+kotlinx-nav3-ui = { module = "org.jetbrains.androidx.navigation3:navigation3-ui", version.ref = "kotlinxNav3Ui" }
+kotlinx-compose-runtime = { module = "org.jetbrains.compose.runtime:runtime", version.ref = "kotlinxCMP" }
+kotlinx-compose-foundation = { module = "org.jetbrains.compose.foundation:foundation", version.ref = "kotlinxCMP" }
+kotlinx-compose-material3 = { module = "org.jetbrains.compose.material3:material3", version.ref = "kotlinxCMP" }
+kotlinx-compose-ui = { module = "org.jetbrains.compose.ui:ui", version.ref = "kotlinxCMP" }
+kotlinx-compose-resources = { module = "org.jetbrains.compose.components:components-resources", version.ref = "kotlinxCMP" }
+kotlinx-compose-ui-tooling = { module = "org.jetbrains.compose.ui:ui-tooling", version.ref = "kotlinxCMP" }
+kotlinx-compose-preview = { module = "org.jetbrains.compose.ui:ui-tooling-preview", version.ref = "kotlinxCMP" }
+kotlinx-coroutines = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-core", version.ref = "kotlinxCoroutines"}
 
-koin-bom                                = { module = "io.insert-koin:koin-bom",                                     version.ref = "koin" }
-koin-core                               = { module = "io.insert-koin:koin-core" }
-koin-android                            = { module = "io.insert-koin:koin-android" }
-koin-compose                            = { module = "io.insert-koin:koin-compose" }
-koin-compose-viewmodel                  = { module = "io.insert-koin:koin-compose-viewmodel" }
-koin-ktor                               = { module = "io.insert-koin:koin-ktor" }
-koin-logger-slf4j                       = { module = "io.insert-koin:koin-logger-slf4j" }
-koin-annotations                        = { module = "io.insert-koin:koin-annotations" }
+koin-bom = { module = "io.insert-koin:koin-bom", version.ref = "koin" }
+koin-core = { module = "io.insert-koin:koin-core" }
+koin-android = { module = "io.insert-koin:koin-android" }
+koin-compose = { module = "io.insert-koin:koin-compose" }
+koin-compose-viewmodel = { module = "io.insert-koin:koin-compose-viewmodel" }
+koin-ktor = { module = "io.insert-koin:koin-ktor" }
+koin-logger-slf4j = { module = "io.insert-koin:koin-logger-slf4j" }
+koin-annotations = { module = "io.insert-koin:koin-annotations" }
 
-androidx-testRunner                     = { module = "androidx.test:runner",                                        version.ref = "androidxTestRunner" }
-kotlin-test                             = { module = "org.jetbrains.kotlin:kotlin-test",                            version.ref = "kotlinxVersion" }
-koin-test                               = { module = "io.insert-koin:koin-test" }
-koin-test-junit4                        = { module = "io.insert-koin:koin-test-junit4" }
+androidx-testRunner = { module = "androidx.test:runner", version.ref = "androidxTestRunner" }
+kotlin-test = { module = "org.jetbrains.kotlin:kotlin-test", version.ref = "kotlinxVersion" }
+koin-test = { module = "io.insert-koin:koin-test" }
+koin-test-junit4 = { module = "io.insert-koin:koin-test-junit4" }
 
 [bundles]
 androidx-ui = [
@@ -65,18 +67,18 @@ kotlinx-compose-ui = [
 koin-core = [
     "koin-core",
     "koin-annotations",
-    "koin-compose-viewmodel"
 ]
+
 kotlinx-navigation = [
     "kotlinx-nav3-ui",
     "kotlinx-nav3-viewmodel"
 ]
 
 [plugins]
-androidApplication                      = { id = "com.android.application",                                         version.ref = "agp" }
-androidMultiplatformLibrary             = { id = "com.android.kotlin.multiplatform.library",                        version.ref = "agp" }
-composeMultiplatform                    = { id = "org.jetbrains.compose",                                           version.ref = "kotlinxCMP" }
-composeCompiler                         = { id = "org.jetbrains.kotlin.plugin.compose",                             version.ref = "kotlinxVersion" }
-kotlinMultiplatform                     = { id = "org.jetbrains.kotlin.multiplatform",                              version.ref = "kotlinxVersion" }
-kotlinx-serialization                   = { id = "org.jetbrains.kotlin.plugin.serialization",                       version.ref = "kotlinxVersion" }
-android-library                         = { id = "com.android.library",                                              version.ref = "agp" }
+androidApplication = { id = "com.android.application", version.ref = "agp" }
+androidMultiplatformLibrary = { id = "com.android.kotlin.multiplatform.library", version.ref = "agp" }
+composeMultiplatform = { id = "org.jetbrains.compose", version.ref = "kotlinxCMP" }
+composeCompiler = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlinxVersion" }
+kotlinMultiplatform = { id = "org.jetbrains.kotlin.multiplatform", version.ref = "kotlinxVersion" }
+kotlinx-serialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlinxVersion" }
+android-library = { id = "com.android.library", version.ref = "agp" }
