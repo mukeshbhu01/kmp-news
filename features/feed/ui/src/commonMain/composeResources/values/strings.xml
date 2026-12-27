@@ -1,3 +1,4 @@
 <resources>
     <string name="page_title_news_feed">News Feed</string>
+    <string name="news_author_name">Author: %s</string>
 </resources>

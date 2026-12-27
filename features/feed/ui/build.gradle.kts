@@ -34,11 +34,13 @@ kotlin {
     sourceSets {
         commonMain.dependencies {
             implementation(project(":core:common"))
+            implementation(project(":features:feed:domain"))
 
             implementation(project.dependencies.platform(libs.koin.bom))
 
             implementation(libs.bundles.kotlinx.compose.ui)
-            implementation(libs.bundles.koin.core)
+            implementation(libs.bundles.koin.presentation)
+            implementation(libs.bundles.coil.image)
         }
     }
 }

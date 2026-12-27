@@ -16,21 +16,24 @@ fun NewsSummaryScreen(
     storyUrl: String,
     onStoryBack: () -> Unit
 ) {
-    SummaryScreenContent()
+    SummaryScreenContent(storyUrl, onStoryBack)
 }
 
-
 @Composable
-private fun SummaryScreenContent() {
+private fun SummaryScreenContent(storyUrl: String, onStoryBack: () -> Unit) {
     DrawScaffold(
-        title = stringResource(Res.string.page_title_news_summary)
+        title = stringResource(Res.string.page_title_news_summary),
+        enableBack = true,
+        onNavigateUp = onStoryBack
     ) {
         Column(
             modifier = Modifier
                 .fillMaxSize()
                 .background(MaterialTheme.colorScheme.background)
         ) {
-
+            NewsWebView(
+                url = storyUrl
+            )
         }
     }
 }

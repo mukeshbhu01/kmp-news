@@ -45,10 +45,13 @@ kotlin {
     sourceSets {
         androidMain.dependencies {
             implementation(libs.bundles.androidx.ui)
+            implementation(project(":data:feed"))
         }
         commonMain.dependencies {
             implementation(project(":features:feed:ui"))
+            implementation(project(":features:feed:domain"))
             implementation(project(":features:summary:ui"))
+            implementation(project(":features:summary:domain"))
 
             implementation(project.dependencies.platform(libs.koin.bom))
 
@@ -57,10 +60,6 @@ kotlin {
             implementation(libs.bundles.koin.core)
 
             implementation(libs.kotlinx.serialization.json)
-        }
-        commonTest.dependencies {
-            implementation(libs.kotlin.test)
-            implementation(libs.koin.test)
         }
         getByName("androidDeviceTest").dependencies {
             implementation(libs.androidx.testRunner)
