@@ -37,6 +37,6 @@ class NewsFeedServiceImpl(
 
     private companion object {
         const val BASE_URL = "newsapi.org"
-        const val API_KEY = "df5ecad77d1f43a7910091f432eb6a9c"
+        const val API_KEY = ""
     }
 }
